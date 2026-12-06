@@ -1,0 +1,20 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "Win32",
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "GRAPHICS_API_OPENGL_33",
+                "PLATFORM_DESKTOP"
+            ],
+            "cppStandard": "c++23",
+            "includePath": [
+                "${workspaceFolder}/libs/raylib/src",
+                "${workspaceFolder}/**"
+            ]
+        }
+    ]
+}
